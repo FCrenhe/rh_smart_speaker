@@ -1,0 +1,15 @@
+# Ignore Python cache
+__pycache__/
+*.pyc
+
+# Ignore virtual environment
+.venv/
+
+# Ignore model files
+models/
+*.pt
+*.bin
+*.ckpt
+
+# Ignore logs
+*.log

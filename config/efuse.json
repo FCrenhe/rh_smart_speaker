@@ -1,0 +1,12 @@
+{
+  "mac_address": "00:e0:4c:68:07:0c",
+  "serial_number": "SN-1274F0ED-00e04c68070c",
+  "hmac_key": "483ebcc35410ccd9e409e5ed2342d2565b375c5cb1fc6febeb4da0991e5fdc3c",
+  "activation_status": false,
+  "device_fingerprint": {
+    "system": "Windows",
+    "hostname": "DESKTOP-F49C1PQ",
+    "mac_address": "00:e0:4c:68:07:0c",
+    "machine_id": "750f469c-5e7a-4621-85d4-7eea4be077c3"
+  }
+}
